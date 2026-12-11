@@ -1,0 +1,13 @@
+{
+  "repository": "yka_ikiiki_record_pub",
+  "type": "public-website",
+  "framework": "nextjs",
+  "runtime": "nodejs",
+  "package_manager": "npm",
+  "language": "typescript",
+  "driver": "none",
+  "crontab_entries": 0,
+  "github_actions_workflows": 0,
+  "auto_test": false,
+  "notes": "公開 Web サイト（Next.js）。自動テストなし。crontab・GitHub Actions の発火なし（AUTOMATION.md 参照）。"
+}
