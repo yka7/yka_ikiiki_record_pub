@@ -7,5 +7,5 @@
 ### Work readiness-doc-consistency
 
 - Status: ready
-- Task:公開サイトの各ページ（vision/features/pricing/contact/experience）の記述と料金表・機能説明の間に数値・日付・リンクの不一致がないかを確認し、発見した不一致を修正する。
-- Acceptance: 全ページの記述を目視確認し、ページ間の数値・日付・リンクの不一致が0件であることを確認できること。修正した場合は該当箇所の再読により正しく反映されていること。
+- Task: `app/vision/page.tsx`、`app/features/page.tsx`、`app/pricing/page.tsx`、`app/contact/page.tsx`、`app/experience/page.tsx` の料金・機能・数値・日付・リンク記述を照合し、不一致があれば該当記述を修正する。
+- Acceptance: 最終報告で5ページすべての照合結果を示し、料金・機能・数値・日付の未解決不一致が0件であること、各内部リンクの参照先が存在することを確認する。修正時は変更箇所と参照先を再確認する。
