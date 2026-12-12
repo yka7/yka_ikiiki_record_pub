@@ -17,6 +17,6 @@
 
 ## 作業の進め方
 
-1. `docs/GOAL.md` の `## Next Action` を確認し、リンク先の ready Work を実行する
-2. 変更は最小限に留め、`LOOP.md` の禁止事項を守る
-3. 検証後にコミット（push は harness が行う）
+1. `docs/GOAL.md` の `## Next Action` が指す `docs/MILESTONES.md` の `Status: ready` Work を実行する
+2. `LOOP.md` と `docs/DOT.md` に従い、目的・安全境界・既存の発火設定を維持する
+3. 変更を検証してコミットし、登録済みTASの公開先へ非draft PRを作成して着地担当へ渡す。default branchへ直接push・mergeしない
