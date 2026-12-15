@@ -10,4 +10,4 @@
 
 ## Next Action
 
-Milestone Work: [readiness-doc-consistency](docs/MILESTONES.md#work-readiness-doc-consistency)
+Milestone Work: [readiness-doc-consistency](MILESTONES.md#work-readiness-doc-consistency)
